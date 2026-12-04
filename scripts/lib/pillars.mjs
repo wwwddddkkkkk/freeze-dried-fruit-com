@@ -76,7 +76,8 @@ export function extractTocFromHtml(html) {
 // an automatically generated slug or a visible label.
 export function ensureH2Anchors(html) {
   return html.replace(/<h2([^>]*?)>([\s\S]*?)<\/h2>/g, (full, attrs, inner) => {
-    const explicit = /\s*\{#([A-Za-z][A-Za-z0-9_.:-]*)\}\s*$/.exec(inner);
+    // Quarterly reports also use year-prefixed HTML IDs such as 2027-outlook.
+    const explicit = /\s*\{#([A-Za-z0-9][A-Za-z0-9_.:-]*)\}\s*$/.exec(inner);
     const visible = explicit ? inner.slice(0, explicit.index).trimEnd() : inner;
     if (explicit) {
       if (/\bid=/.test(attrs)) return `<h2${attrs}>${visible}</h2>`;

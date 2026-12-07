@@ -29,11 +29,11 @@ sources:
     publisher: "U.S. Federal Maritime Commission"
     note: "FMC resources on demurrage and detention oversight, billing practices, and importer protections under the Ocean Shipping Reform Act."
   - title: "How EXW, FOB, CIF, and DDP Change Freeze-Dried Fruit Quotes"
-    url: "/articles/how-exw-fob-cif-and-ddp-change-freeze-dried-fruit-quotes"
+    url: "/articles/how-exw-fob-cif-and-ddp-change-freeze-dried-fruit-quotes/"
     publisher: "Freeze-Dried-Fruit.com"
     note: "Companion article on how Incoterms decide who controls inland movement and clearance, which drives who carries demurrage and detention risk."
   - title: "How FSVP Changes Freeze-Dried Fruit Import Buying"
-    url: "/articles/how-fsvp-changes-freeze-dried-fruit-import-buying"
+    url: "/articles/how-fsvp-changes-freeze-dried-fruit-import-buying/"
     publisher: "Freeze-Dried-Fruit.com"
     note: "Companion article on import supplier verification, where missing documents can delay clearance and trigger demurrage."
 ---
